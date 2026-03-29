@@ -220,7 +220,7 @@ details[open] .overlay {
   position: absolute;
   justify-self: center;
 
-  padding: 20px clamp(20px, 60px, 100px);
+  padding: 20px clamp(10px, 4.167vw, 100px);
   display: flex;
   flex-direction: row;
   justify-content: space-between;
