@@ -86,7 +86,11 @@ h1 {
 
 @media (max-width: 1200px) {
 main {
-  margin-left: 2vw;
   margin-right: 2vw;
+}
+}
+@media (max-width: 900px) {
+main {
+  margin-left: 2vw;
 }
 }
