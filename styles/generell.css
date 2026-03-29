@@ -16,7 +16,7 @@ body{
 }
 
 main {
-  margin-top: 30vw;
+  margin-top: 21.04vw;
   margin-left: 80px;
   margin-right: 80px;
   margin-bottom: 300px;
@@ -389,11 +389,11 @@ footer {
   .menu-mobile {
     display: none;
   }
-
   
   main {
     margin-left: 2vw;
     margin-right: 2vw;
+    margin-top: 30vw;
   } 
 }
 
@@ -407,4 +407,8 @@ footer {
   .--section-horizontal{
     grid-template-columns: auto auto auto;
   }
+  .--logo {
+    margin-left: 0;
+  }
 }
+

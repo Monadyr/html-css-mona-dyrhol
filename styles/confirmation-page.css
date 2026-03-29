@@ -1,5 +1,7 @@
 main {
-  margin: 300px 8% 15% 8%;
+  margin-top: 23.403vw;
+  margin-left: 13.056vw;
+  margin-right: 13.056vw;
 }
 
 h1 {
@@ -61,6 +63,7 @@ h3 span {
   font-size: 15px;
   color: #409B34;
   align-items: center;
+  text-wrap: nowrap;
 }
 
 .purchased-items .quantity-box {
@@ -122,6 +125,9 @@ h3 span {
     grid-template-rows: auto 1fr;
     row-gap: 5vw;
   }
+  main{
+    margin-top: 30vw;
+  }
 }
 
 @media (max-width: 600px){
@@ -137,7 +143,7 @@ h3 span {
     grid-template-rows: auto auto auto;
 
   }
-  .purchased-items span {
+  .quantity-box {
     position: absolute;
     justify-self: end;
   }

@@ -1,3 +1,6 @@
+main{
+  margin-top: 23.125vw;
+}
 h1 {
   font-family: var(--second-font-family);
   font-size: clamp(20px, 2.08vw, 50px);

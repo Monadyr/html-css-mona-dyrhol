@@ -1,4 +1,6 @@
-
+main {
+  margin-top: 25.903vw;
+}
 .product-detail{
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -59,7 +61,7 @@
 
 h1,
 h2 {
-  font-size: clamp(15px, 2vw, 50px);
+  font-size: clamp(15px, 2.084vw, 50px);
   font-weight: 650;
   margin: 1vw 0 1vw 0;
 }
@@ -68,7 +70,7 @@ h2{
 }
 
 .info-section p {
-  font-size: clamp(12px, 1.2vw 30px);
+  font-size: clamp(12px, 1.042vw, 30px);
   margin: 0vw 0 2vw 0;
   justify-content: center;
   object-fit: contain;
@@ -84,13 +86,14 @@ h2{
 
 .size-button {
   display: block;
+  font-size: 15px;
   width: 215px;
   height: 37px;
   border: solid;
   border-radius: 8px;
   border-color: rgba(0, 0, 0, 34%);
   padding-left: 10px;
-  line-height: 2; 
+  line-height: 2.5; 
   object-fit: contain;
   cursor: pointer;
 }
@@ -98,12 +101,12 @@ h2{
 .options {
   position: absolute;
   display: none;
-  width: 226px;
+  width: 228px;
   height: 185px;
   border: none;
   padding: 0;
-  top:20%;
-
+  top:25px;
+  z-index: 2;
 }
 
 .arrow{
