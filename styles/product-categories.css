@@ -60,7 +60,8 @@ h1 {
   box-shadow: 1px 1px 10px  rgba(10, 54, 65, 50%);
 }
 
-.product-preview p {
+.product-preview p,
+.brand-product {
   font-size: 12px;
   line-height: 1;
 }
