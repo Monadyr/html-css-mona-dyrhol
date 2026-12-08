@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles/generell.css">
   <link rel="stylesheet" href="styles/cart.css">
   <link rel="stylesheet" href="styles/filter-button.css">
-  <title>Rainy Days Home</title>
+  <title>Rainy Days | Cart</title>
   <link rel="icon" href="images/RainyDays-Icon.png">
 </head>
 <body>
@@ -187,7 +187,7 @@
 
     <div class="cart-container">
       <div class="cart-items">
-        <img src="images/products/RainyDays_Jacket4.jpg" alt="black jacket with white details" style="width:150px;">
+        <img src="images/products/RainyDays_Jacket4.jpg" alt="black jacket with white details" class="cart-product">
         <p class="brand-product">Rainydays<span>JACKET</span></p>
         <p class="price">2 295,00kr</p>
       </div>
@@ -272,20 +272,28 @@
       </label> 
 
       <div class="card-number-section">
-       <input type="text" id="card-number" inputmode="numeric" placeholder="Enter card number" required>
-       <label for="card-number" class="card-information">Card</label>
-
-       <div class="security-code">
-       <div class="cvc-code">
-        <label for="cvc"><span class="code">CVC</span></label>
-        <input type="text" id="cvc" inputmode="numeric" placeholder="123" required>
-       </div>
-       
-       <div class="expiry-code">
-        <label for="expiry"><span class="code">Exp date</span></label>
-        <input type="text" id="expiry" inputmode="numeric" placeholder="MM/YY" required>
-       </div>
-      </div>
+        <div class="card-numb">
+          <input type="text" id="card-number" inputmode="numeric" placeholder="Enter card number" autocomplete="cc-number" required>
+          <label for="card-number" class="card-information">
+            Card
+          </label>
+        </div>
+      
+        <div class="security-code">
+          <div class="cvc-code">
+            <label for="cvc">
+              CVC
+            </label>
+            <input type="text" id="cvc" inputmode="numeric" placeholder="123" autocomplete="cc-csc" required>
+          </div>
+          
+          <div class="expiry-code">
+            <label for="expiry">
+              Exp date
+            </label>
+            <input type="text" id="expiry" inputmode="numeric" placeholder="MM/YY" autocomplete="cc-exp" required>
+          </div>
+        </div>
      </div>
     </div> 
       

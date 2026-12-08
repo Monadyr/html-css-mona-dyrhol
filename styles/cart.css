@@ -22,6 +22,9 @@ h1 {
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
 }
+.cart-product{
+  width: 150px;
+}
 
 .brand-product {
   font-size: 15px;
@@ -136,10 +139,9 @@ h1 {
 .payment-method {
   position: relative;
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: repeat(4, auto);
   width: fit-content;
-  column-gap: 5px;
-  row-gap: 5px;
+  gap: 5px;
   align-items: center;
 }
 
@@ -158,10 +160,11 @@ h1 {
   top: 10px;
   pointer-events: none;
   background-color: white;
-  padding: 1px;
+  padding: 0 5px;
   font-size: 12px;
   color: #4F656A;
   z-index: 1;
+  transition: top 0.2s ease, font-size 0.2s ease;
 }
 
 .payment-method input[type="radio"]{
@@ -169,19 +172,17 @@ h1 {
   opacity: 0;
   
 }
-.card-number-section input:focus + label,
-.card-number-section input:valid + label,
-.card-information input:focus + label,
-.card-information input:valid + label, 
-.input-section input:focus + label,
-.input-section input:valid + label {
+
+input:focus + label,
+input:valid + label {
   top: -8px;
   left: 15px;
   font-size: 10px;
   color: black;
 }
-.payment-method label:focus,
-.payment-method input:focus + label {
+
+ label:focus,
+ input:focus + label {
   outline: 2px solid #1b68db;
   outline-offset: 2px;
 }
@@ -206,26 +207,34 @@ input:focus::placeholder{
   max-height: 500px;
   border: 1px solid #4F656A;
   margin-left: 0;
+  display: block;
 }
 
 .card-number-section{
-  position: relative;
-  margin: 10px;
-  margin-left: -200px;
-  width: 226px;
-  height: 85px;
+  display: none;
+  position: absolute;
+  top: 100%;
+  margin: 0;
+  width: 100%;
   border-radius: 8px;
+  border: 1px solid #4F656A;
   color: #4F656A;
-  overflow: hidden;
+  overflow: visible;
   max-height: 0;
   background: white;
 } 
+.card-numb{
+  position: relative;
+}
+
 #card-number {
-  width: 226px;
-  padding: 10px 10px 15px 10px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
   border: none;
   border-bottom: 1px solid #4F656A;
   outline: none;
+  border-radius: 8px 8px 0 0;
 }
 .security-code {
   display: flex;
@@ -238,19 +247,16 @@ input:focus::placeholder{
 #cvc {
 width: 50px;
 border: none;
-padding: 15px 10px 10px 60px;
+padding: 12px 10px 12px 60px;
 font-size: 12px;
+border-radius: 8px;
 }
 #cvc{
 padding-left: 40px;
 }
-.cvc-code label{
-left: 10px;
-top: 15px;
-}
 .expiry-code label{
   left: 0;
-  top: 15px
+  background: inherit;
 }
 .expiry-code,
 .cvc-code {
@@ -260,7 +266,11 @@ font-size: 12px;
 
 .payment-method-select:hover,
 .card-info:hover {
-  border: solid thin;
+  border-color:#000;
+}
+.payment-method-select,
+.card-info {
+  border: solid 1px transparent;
 }
 
 /*Purchase button*/

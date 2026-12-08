@@ -45,6 +45,9 @@ h2 {
   padding: 10px;
   margin-bottom: auto;
 }
+.confirmation-product {
+  width: 150px;
+}
 
 h3 {
   font-size: 15px;
